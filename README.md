@@ -1,6 +1,6 @@
 # Hi, I'm TK (`TkFlux`)
 
-B.S. Data Science student at Middle Tennessee State University (4.0 GPA, projected 2028).
+B.S. Data Science student at Middle Tennessee State University.
 I build small, careful tools — public-records feeds, educational physics visualizations,
 and learning apps — and I'm curious about consciousness research, AI agents, and
 SETI-style anomaly work.
